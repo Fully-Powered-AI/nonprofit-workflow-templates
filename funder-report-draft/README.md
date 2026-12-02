@@ -29,7 +29,7 @@ The grants manager starts it as a reporting date approaches, once the period's a
 
 - **The funder's reporting template,** with its questions, limits and any number it asks for.
 - **The reporting period, the due date and the currency of the amounts.**
-- **Activity records** for the period, each with the record that backs it.
+- **Activity records** for the period, exported from your case management system or the records you keep, each with the record that backs it.
 - **Approved outcome measures,** with targets and the figures recorded so far.
 - **Finance-reviewed spending** by budget line.
 - **The program lead's notes** on changes and difficulties, what was planned for the period, and the previous report for the wording of earlier commitments, if you have them.
